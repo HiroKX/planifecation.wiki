@@ -3,7 +3,13 @@
   # #1 : 14/11/2023
 
   * Travail
-    * Présentation de notre travail jusque là, l'avancement sur le front, début du chantier sur le back, test d'une connexion SSO,
+     * Front
+       * Page Login
+       * Page Inscription
+       * Page Dashboard
+       * Page Home
+    * Connexion
+      * Essais en SSO
 
   * Implémentations : 
     * react-native-paper
