@@ -3,7 +3,7 @@
   # #1 : 14/11/2023
 
   * Travail
-    *Présentation de notre travail jusque là, l'avancement sur le front, début du chantier sur le back, test d'une connexion SSO,
+    * Présentation de notre travail jusque là, l'avancement sur le front, début du chantier sur le back, test d'une connexion SSO,
 
   * Implémentations : 
     * react-native-paper
