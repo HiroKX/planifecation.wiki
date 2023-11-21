@@ -3,18 +3,30 @@
  ## 21/11/2023 :
 
   * Feeling : 
-    * 🌞 : 
-    * 🌧️ :
+    * 🌞 : II
+    * 🌧️ : I
     * 🌩️ : 
-    * 🌪️ :
+    * 🌪️ : I
 
   * Analogie de la grimpe : 
-    * 🌞 Sun: 
+    * 🌞 Sun :
+      * Bonne estimation des tâches
+      * GraphQL et sa CD 
     * 🌵 Weeds : 
+      * Google SSO
     * 🧗🏻 Climbing :
+      * Aider Louis
+      * Figma
     * 🏥 Falling : 
+      * Optimisation de code
     * ⚡ Storm : 
-    * 🧭 Compass :  
+      * iOS accès API
+      * Build depuis GIT
+    * 🧭 Compass :
+      * Features back  
+      * Tests
+      * README
+      * Documentation
 
   * Ressenti personnel : 
     * Robin : 
