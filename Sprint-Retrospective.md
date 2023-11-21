@@ -27,9 +27,4 @@
       * Tests
       * README
       * Documentation
-
-  * Ressenti personnel : 
-    * Robin : 
-    * Thomas : 
-    * Louis : 
-    * Tim : 
+      * Organisation de projet
