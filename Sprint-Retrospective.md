@@ -15,3 +15,9 @@
     * 🏥 Falling : 
     * ⚡ Storm : 
     * 🧭 Compass :  
+
+  * Ressenti personnel : 
+    * Robin : 
+    * Thomas : 
+    * Louis : 
+    * Tim : 
