@@ -5,10 +5,18 @@ C'est seulement après quelques essais que nous avons compris que MUI n'est util
 
 # Équivalence React-Native
   ##  Premier essai
+Tentative de trouver différents modules dans la librairie react-native. Tests sur quelques-uns mais pas convainquant : Pas de syntaxes communes entre les différents composants, beaucoup de dépendances à des modules externes. Modules externes pas forcément bien maintenus
+
   ## Deuxième essai
+React-native-paper sélectionné, meilleur rapport qualité / quantité de composants Material + maintenu + bien documenté
+Implémenter dans le projet et override de tous les composants pour créer des templates afin d'avoir une configuration commune et que ce soit simple à implémenter dans les vues.
 
 # Thème sombre et gestion du thème sombre
 
   ## Génération
+Génération d'un thème graphique MD3 (adaptable sous react-native-paper) avec une couleur principale, une couleur d'asset et une couleur de warning, leurs contrastes ont été auto-générés
+
+Le thème est stocké en tant que constante sous le projet 
+
   ## Implémentation
 https://blog.logrocket.com/comprehensive-guide-dark-mode-react-native/
