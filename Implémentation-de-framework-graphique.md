@@ -20,3 +20,4 @@ Le thème est stocké en tant que constante sous le projet
 
   ## Implémentation
 https://blog.logrocket.com/comprehensive-guide-dark-mode-react-native/
+https://m3.material.io/styles/color/static/custom-brand
