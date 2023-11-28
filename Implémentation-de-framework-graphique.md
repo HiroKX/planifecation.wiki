@@ -25,6 +25,10 @@ Les couleurs sélectionnées : https://coolors.co/edf7fd-062333-a09db9-8aae1e-04
 Lié au commit : f4a9511857a17af7736b9b1d8e4f53bbcd9592d0
 Le thème généré par le générateur fourni par Material Design n'est pas convaincant car il est assez éloigné des couleurs utilisées pour générer
 
+ ### Test 2
+Lié au commit : 1e124fc108987a4b07d779a7b0753df3f189b5de
+Tentative d'implémentation avec la doc de Paper : https://callstack.github.io/react-native-paper/docs/guides/theming/#simple-built-in-theme-overrides
+Le type n'est pas adapté pour React Navigation mais fix possible
 
   ## Implémentation
 https://blog.logrocket.com/comprehensive-guide-dark-mode-react-native/
