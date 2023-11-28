@@ -17,7 +17,8 @@ Implémenter dans le projet et override de tous les composants pour créer des t
 Génération d'un thème graphique MD3 (adaptable sous react-native-paper) avec une couleur principale, une couleur d'asset et une couleur de warning, leurs contrastes ont été auto-générés
 
 https://m3.material.io/styles/color/static/custom-brand
-https://coolors.co/
+
+Les couleurs sélectionnées : https://coolors.co/edf7fd-062333-a09db9-8aae1e-041825
 
 Le thème est stocké en tant que constante sous le projet 
 
