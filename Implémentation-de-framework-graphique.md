@@ -20,7 +20,11 @@ https://m3.material.io/styles/color/static/custom-brand
 
 Les couleurs sélectionnées : https://coolors.co/edf7fd-062333-a09db9-8aae1e-041825
 
-Le thème est stocké en tant que constante sous le projet 
+ ### Test 1
+![image](https://github.com/HiroKX/planifecation/assets/27964078/b9404546-ab22-47a9-9e3f-09d72547e6c8)
+Lié au commit : f4a9511857a17af7736b9b1d8e4f53bbcd9592d0
+Le thème généré par le générateur fourni par Material Design n'est pas convaincant car il est assez éloigné des couleurs utilisées pour générer
+
 
   ## Implémentation
 https://blog.logrocket.com/comprehensive-guide-dark-mode-react-native/
