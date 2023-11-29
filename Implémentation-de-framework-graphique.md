@@ -27,6 +27,7 @@ Le thème généré par le générateur fourni par Material Design n'est pas con
 
  ### Test 2 - ✅ 
 ~~Lié au commit : 1e124fc108987a4b07d779a7b0753df3f189b5de~~ (disparu suite à une manipulation de git faite par un cascadeur débutant)
+```Markdown
 [x] Tentative d'implémentation avec la doc de Paper : https://callstack.github.io/react-native-paper/docs/guides/theming/#simple-built-in-theme-overrides
 [x] Le type n'est pas adapté pour React Native Navigation mais création d'un type spécial découlant du thème pour l'implémenter au Provider de React Native Navigation
 [x] Customisation du thème généré pour correspondre aux envies initiales
@@ -35,7 +36,7 @@ Le thème généré par le générateur fourni par Material Design n'est pas con
 [ ] S'assurer que le thème soit homogène, lisible et ne comporte pas de problèmes visuels sur l'application
 [ ] Customisation d'un deuxième thème pour en faire un thème sombre
 [ ] Créer la logique pour passer d'un thème à l'autre selon les envies de l'utilisateur.
-
+```
 
   ## Implémentation
 https://blog.logrocket.com/comprehensive-guide-dark-mode-react-native/
