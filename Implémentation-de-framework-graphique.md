@@ -33,8 +33,10 @@ Le thème généré par le générateur fourni par Material Design n'est pas con
 [x] Customisation du thème généré pour correspondre aux envies initiales
 ![image](https://github.com/HiroKX/planifecation/assets/27964078/89cdb03e-2e27-4e5c-ba46-4d0486e6818e)
 
-[ ] S'assurer que le thème soit homogène, lisible et ne comporte pas de problèmes visuels sur l'application
+[X] S'assurer que le thème soit homogène, lisible et ne comporte pas de problèmes visuels sur l'application
+
 [ ] Customisation d'un deuxième thème pour en faire un thème sombre
+
 [ ] Créer la logique pour passer d'un thème à l'autre selon les envies de l'utilisateur.
 
 
