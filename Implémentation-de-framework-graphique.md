@@ -29,8 +29,11 @@ Le thème généré par le générateur fourni par Material Design n'est pas con
 ~~Lié au commit : 1e124fc108987a4b07d779a7b0753df3f189b5de~~ (disparu suite à une manipulation de git faite par un cascadeur débutant)
 
 [x] Tentative d'implémentation avec la doc de Paper : https://callstack.github.io/react-native-paper/docs/guides/theming/#simple-built-in-theme-overrides
+
 [x] Le type n'est pas adapté pour React Native Navigation mais création d'un type spécial découlant du thème pour l'implémenter au Provider de React Native Navigation
+
 [x] Customisation du thème généré pour correspondre aux envies initiales
+
 ![image](https://github.com/HiroKX/planifecation/assets/27964078/89cdb03e-2e27-4e5c-ba46-4d0486e6818e)
 
 [X] S'assurer que le thème soit homogène, lisible et ne comporte pas de problèmes visuels sur l'application
