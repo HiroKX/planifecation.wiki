@@ -58,3 +58,4 @@
     * 🧭 Compass :
       * Se renseigner pour le storing de data
       * Test à implémenter
+      * Donner les accès serveur à Thomas
