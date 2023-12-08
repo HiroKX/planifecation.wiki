@@ -19,8 +19,18 @@ Le thème ne pouvant donc pas être changé dynamiquement, nous avons estimé qu
 
 En effet, une solution pourrait être de présenter un style commun à tous les thèmes pour ce composant, qui serait utilisable dans un thème clair ou un thème sombre.
 
-## Troisième essai : React Native Calendario
+## Troisième essai : React Native Calendario ❎ 
 
 https://github.com/maggialejandro/react-native-calendario
+
+Essais d'implémentation peu fructueux, plus difficile à mettre en place que les autres pour moins de features, plus de restrictions et surtout un problème de ressources au moment de lui passer notre thème customisé, qui ne semble pas être settable dynamiquement. Posera donc de gros problèmes à render lors du changement de thème. Non envisageable
+
+![image](https://github.com/HiroKX/planifecation/assets/27964078/312effde-df4e-43a2-be93-38aa8288f4b8)
+
+## Quatrième : On repasse sur React Native Calendars
+
+https://github.com/wix/react-native-calendars
+
+Tant pis, on fera un thème fixe pour ce calendrier, ses features sont intéressantes, elles compenseront ce point négatif.
 
 
