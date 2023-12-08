@@ -11,6 +11,7 @@ Néanmoins, l'application est plus concentrée autour de la sélection de dates,
 
 ## Deuxième essai : React Native Calendars ❓ 
 
+Lié au commit : 4a6cb83599c984d5c0a733bf6eb3d2af9c39b0ca
 https://github.com/wix/react-native-calendars
 
 Des features intéressantes, de belles vues et beaucoup de customisation possible. Un candidat qui fut très prometteur jusqu'à la découverte d'un point bloquant assez frustrant : https://github.com/wix/react-native-calendars/issues/982
