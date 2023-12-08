@@ -12,6 +12,7 @@ Néanmoins, l'application est plus concentrée autour de la sélection de dates,
 ## Deuxième essai : React Native Calendars ❓ 
 
 Lié au commit : 4a6cb83599c984d5c0a733bf6eb3d2af9c39b0ca
+
 https://github.com/wix/react-native-calendars
 
 Des features intéressantes, de belles vues et beaucoup de customisation possible. Un candidat qui fut très prometteur jusqu'à la découverte d'un point bloquant assez frustrant : https://github.com/wix/react-native-calendars/issues/982
@@ -23,6 +24,7 @@ En effet, une solution pourrait être de présenter un style commun à tous les 
 ## Troisième essai : React Native Calendario ❎ 
 
 Lié au commit : fa292c581c767f25b740e4fd92fc9b1c6113b7b2
+
 https://github.com/maggialejandro/react-native-calendario
 
 Essais d'implémentation peu fructueux, plus difficile à mettre en place que les autres pour moins de features, plus de restrictions et surtout un problème de ressources au moment de lui passer notre thème customisé, qui ne semble pas être settable dynamiquement. Posera donc de gros problèmes à render lors du changement de thème. Non envisageable
