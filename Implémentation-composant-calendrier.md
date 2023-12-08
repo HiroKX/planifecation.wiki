@@ -21,6 +21,7 @@ En effet, une solution pourrait être de présenter un style commun à tous les 
 
 ## Troisième essai : React Native Calendario ❎ 
 
+Lié au commit : fa292c581c767f25b740e4fd92fc9b1c6113b7b2
 https://github.com/maggialejandro/react-native-calendario
 
 Essais d'implémentation peu fructueux, plus difficile à mettre en place que les autres pour moins de features, plus de restrictions et surtout un problème de ressources au moment de lui passer notre thème customisé, qui ne semble pas être settable dynamiquement. Posera donc de gros problèmes à render lors du changement de thème. Non envisageable
