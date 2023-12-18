@@ -59,3 +59,27 @@
       * Se renseigner pour le storing de data
       * Test à implémenter
       * Donner les accès serveur à Thomas
+
+## 18/12/2023 :
+
+  * Feeling : 
+    * 🌞 : I
+    * 🌧️ : II
+    * 🌩️ : I
+    * 🌪️ : 
+
+  * Analogie de la grimpe : 
+    * 🌞 Sun :
+      * Bonne avancée sur le projet en global
+    * 🌵 Weeds : 
+    * 🧗🏻 Climbing :
+      * Régularité dans le travail (plus de sessions de travail)
+      * Que tout le monde s'investisse sur les reviews
+    * 🏥 Falling :
+      * Trouver une méthodologie de travail pour bien inclure Louis 
+    * ⚡ Storm : 
+    * 🧭 Compass :
+      * Intégrer des tests (au moins GraphQL)
+      * React Forms
+      * QUE LOUIS SOIT A L'AISE 👌🏻
+      * Réussir à implémenter un sensor
