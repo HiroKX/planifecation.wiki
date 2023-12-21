@@ -9,11 +9,11 @@ Après consultation des différents modules proposant une roue pour choisir les 
 
 ## ~~React-Native-Paper-Tabs~~
 
-~~ Une bien belle librairie permettrant de faire des tabs de manière dynamique, nous l'avions bien implémenté avant d'être stoppé net par une fonctionnalité nous déplaisant : Changer dynamiquement le string du label d'une tab faisait re-render tout le composant child. Ce qui était un problème pour nous. Nous avons eu comme idée d'essayer de remplacer le string du label par un <Text> avec sa valeur dynamiquement modifiée en espérant que cela ne render pas tout le child. Paper-Tabs ne permettait pas de mettre un autre type qu'un string, nous nous sommes donc rabattus sur Material Tabs Navigation.
+~~ Une bien belle librairie permettrant de faire des tabs de manière dynamique, nous l'avions bien implémenté avant d'être stoppé net par une fonctionnalité nous déplaisant : Changer dynamiquement le string du label d'une tab faisait re-render tout le composant child. Ce qui était un problème pour nous. Nous avons eu comme idée d'essayer de remplacer le string du label par un <Text> avec sa valeur dynamiquement modifiée en espérant que cela ne render pas tout le child. Paper-Tabs ne permettait pas de mettre un autre type qu'un string, nous nous sommes donc rabattus sur Material Tabs Navigation.~~
 
 ## ~~Material Bottom Tabs Navigation~~
 
-~~ Module de React-native Navigation que nous avons déjà implémenté et qui a bien fait ses preuves. Après quelques tests et de difficultés à mettre à jour le thème pour qu'il corresponde à nos attentes. Vient au tour du label. Malheureusement, après recherches, il s'avère que Material Bottom Tabs Navigation et Material Top Tabs Navigation ne prennent pas les mêmes types en paramètres et évidemment celle que l'on a choisi en premier pour tester ne prend que des string
+~~ Module de React-native Navigation que nous avons déjà implémenté et qui a bien fait ses preuves. Après quelques tests et de difficultés à mettre à jour le thème pour qu'il corresponde à nos attentes. Vient au tour du label. Malheureusement, après recherches, il s'avère que Material Bottom Tabs Navigation et Material Top Tabs Navigation ne prennent pas les mêmes types en paramètres et évidemment celle que l'on a choisi en premier pour tester ne prend que des string~~
 
 ## Material Top Tabs Navigation
 
