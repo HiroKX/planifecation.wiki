@@ -83,3 +83,29 @@
       * React Forms
       * QUE LOUIS SOIT A L'AISE 👌🏻
       * Réussir à implémenter un sensor
+
+## 08/01/2023 :
+
+  * Feeling : 
+    * 🌞 : III
+    * 🌧️ : I
+    * 🌩️ : 
+    * 🌪️ : 
+
+  * Analogie de la grimpe : 
+    * 🌞 Sun :
+      * Assez content de l'implémentation de Reanimated / Gesture Handler / SKIA
+      * Bonne avancée générale
+      * On est tous à l'aise sur le projet
+    * 🌵 Weeds : 
+       * Mettre moins de US dans les sprints car on a d'autres projets à gérer aussi
+    * 🧗🏻 Climbing : 
+    * 🏥 Falling :
+      * Refaire plus propre l'agenda
+      * Dépendances de dépendances embêtant à gérer
+    * ⚡ Storm : 
+    * 🧭 Compass :
+       * Les tests encore et toujours
+       * Implémentation des React Forms
+       * Mettre le gyroscope
+       * Architecture monorepo à voir
