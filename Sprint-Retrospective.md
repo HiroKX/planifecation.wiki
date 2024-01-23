@@ -110,3 +110,31 @@
        * Mettre le gyroscope
        * Architecture monorepo à voir
        * Environnement de test dynamique pour le serveur
+
+## 23/01/2023 :
+
+  * Feeling : 
+    * 🌞 : I
+    * 🌧️ : II
+    * 🌩️ : 
+    * 🌪️ : I
+
+  * Analogie de la grimpe : 
+    * 🌞 Sun :
+      * Signaux pratiquement acquis, pratique mais pas miraculeux
+    * 🌵 Weeds : 
+    * 🧗🏻 Climbing : 
+      * Axer sur un capteur en vue de la démo
+      * Terminer l'agenda
+      * Terminer la dockerisation
+    * 🏥 Falling :
+      * Attention aux projets parallèles
+    * ⚡ Storm :
+      * Utiliser un signal dans le cadre d'un form (à voir à plusieurs)
+      * Lier le gyroscope à la sélection d'heure
+    * 🧭 Compass :
+       * Accompagner Louis pour l'aider à comprendre
+       
+       
+       
+       
