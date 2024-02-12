@@ -157,6 +157,6 @@
       * Pas sûr de la faisabilité pour l'intégration du gyroscope au datePicker
     * 🧭 Compass :
       * Retour du figma pour les améliorations UI
-      * Nettoyer le GitHub pour qu'il soit plus clair et plus visible
+      * Nettoyer le GitHub pour qu'il soit plus clair et plus lisible
        
        
