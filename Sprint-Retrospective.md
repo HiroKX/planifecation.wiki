@@ -135,6 +135,27 @@
     * 🧭 Compass :
        * Accompagner Louis pour l'aider à comprendre
        
-       
+ ## 12/02/2024 :
+
+  * Feeling : 
+    * 🌞 : III
+    * 🌧️ : I
+    * 🌩️ : 
+    * 🌪️ : 
+
+  * Analogie de la grimpe : 
+    * 🌞 Sun :
+      * Clavier virtuel
+      * Gyroscope
+    * 🌵 Weeds : 
+      * Arrêter de s'y prendre à la dernière minute (pour certains)
+    * 🧗🏻 Climbing :
+      * Amélioration de l'UI et opti du code pour faire des démos beaucoup plus qualitatives
+    * 🏥 Falling : 
+      * Préparer une solution de secours pour utiliser le gyroscope
+    * ⚡ Storm : 
+      * Pas sûr de la faisabilité pour l'intégration du gyroscope au datePicker
+    * 🧭 Compass :
+      * Retour du figma pour les améliorations UI
        
        
