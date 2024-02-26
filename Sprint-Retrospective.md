@@ -158,5 +158,33 @@
     * 🧭 Compass :
       * Retour du figma pour les améliorations UI
       * Nettoyer le GitHub pour qu'il soit plus clair et plus lisible
-       
-       
+
+ ## 26/02/2024 :
+
+  * Feeling : 
+    * 🌞 : II
+    * 🌧️ : I
+    * 🌩️ : 
+    * 🌪️ : 
+    * 💀 : I  (la maladie)
+
+  * Analogie de la grimpe : 
+    * 🌞 Sun : 
+      * Custom font facile à implémenter
+      * Réussi à utiliser Figma
+      * Slider qui fonctionne bien (et c'est rigolo)
+      * Retour haptique incroyablement rapide et facile à mettre en place
+      * Les signaux c'est cool
+    * 🌵 Weeds : 
+      * Arrêter de tomber malade (ou faire semblant)
+    * 🧗🏻 Climbing :
+      * Tests e2e
+    * 🏥 Falling : 
+      * Les chèvres
+    * ⚡ Storm : 
+      * Gyroscope toujours à mettre en place
+    * 🧭 Compass :
+      * Tests
+      * Refonte thème
+      * Retour haptique 
+      * Figma pour proposer d'autres refontes
