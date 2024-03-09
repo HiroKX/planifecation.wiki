@@ -2,25 +2,58 @@
 
 ## Apollo
 
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| Client | Pouvoir communiquer avec le serveur GraphQL | Nous semblait le plus proportionné et fonctionnel avec nos recherches | N/A | N/A |
+| Serveur | Avoir un serveur avec API GraphQL | Nous semblait le plus proportionné et fonctionnel avec nos recherches | N/A | N/A |
+
 ## Babel
+
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| Babel Core | N/A | Requis pour Metro | N/A | N/A |
+| [dotenv](https://github.com/goatandsheep/react-native-dotenv) | Avoir des Secret locaux | Apparu le plus fonctionnel et à jour lors de nos recherches | Était difficile à configurer | N/A |
+
 
 ## Preact Signals
 
-## react-native-community
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| [signals-react](https://github.com/preactjs/signals) | Passer facilement des données variables entre composants | Recherches et veille technique nous a fait découvrir cette solution. Nous avons voulu l'essayer pour prendre la main sur ce concept qui semble être commun à beaucoup de frameworks typescript | Syntaxe qui peut porter à confusion, si l'objet entier n'est pas modifié (signal.value pour un rendu dynamique, signal.value.autre ne render pas dynamiquement) | [mavericks-js/signals](https://github.com/maverick-js/signals) : Moins mis à jour mais syntaxe plus claire pour comprendre le concept |
+
+## react-native-datetimepicker
+
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| [datetimepicker](https://github.com/react-native-datetimepicker/datetimepicker) | Avoir une sélection simple pour les dates et heures | Seule possibilité qui fonctionnait à cause de Expo | Obligé d'avoir deux composants différents entre iOS et Android car un code commun ne rend pas sous iOS. Obligé d'avoir un picker date et un picker time pour Android | Non à cause d'Expo | 
+
+Expo demande une configuration et du versioning spécifique qui ne permet pas de rajouter tout ce que l'on souhaite
 
 ## react-navigation
 
-### bottom-tabs
-
-### material-top-tabs
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| [*](https://github.com/react-navigation/react-navigation) | Pouvoir naviguer facilement entre les composants de l'application | Conseillé par le professeur / trouvé lors de recherches personnelles | N/A | N/A |
+| bottom-tabs | Pouvoir faire un sous-menu dans un composant | Était un bon compromis entre customisation de style, mise à jour et fonctionnement | Le nom des tabs ne pouvait pas être dynamique | navigation top-tabs |
+| top tabs | Pouvoir faire un sous-menu dans un composant | Permettait de passer outre la limitation technique du bottom-tabs | Fonctionnel mais la mise en place entre 3 librairies trop complexe | Laisser tomber la vue avec tabs et revoir notre plan initial
 
 ## Skia
 
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| [skia](https://github.com/Shopify/react-native-skia) | Pouvoir dessiner su l'écran | Conquis par les différentes démos disponibles, semble ULTRA complet et permet d'énormément jouer avec le front-end | Requiert d'autres libraries qui ont été difficiles à installer sur notre configuration expo | N/A |
+
 ## Jest
+
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| [jest](https://github.com/jestjs/jest) | Faire des tests unitaires | solution la plus répandue pour des tests en JS | Ne fonctionne pas à cause d'une librairie nous servant pour stocker les données, impossible de tester sans | Nécessaire mais non trouvée |
 
 ## Luxon
 
-## dotenv
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| [luxon](https://github.com/moment/luxon) | Pouvoir traiter les Date en JS de manière plus simple | Successeur à moment.js qui était la référence jusque là, habitude de moment.js | Syntaxe et documentation pas très claire bien que très fonctionnel, techniquement entièrement uniquement avec les dates JS | Ne pas s'en servir et composer avec les Date de JS
 
 ## expo
 ### expo sensors
