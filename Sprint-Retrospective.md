@@ -188,3 +188,27 @@
       * Refonte thème
       * Retour haptique 
       * Figma pour proposer d'autres refontes
+
+ ## 11/03/2024 :
+
+  * Feeling : 
+    * 🌞 : II
+    * 🌧️ : I
+    * 🌩️ : I
+    * 🌪️ : 
+
+  * Analogie de la grimpe : 
+    * 🌞 Sun : 
+      - Refonte graphique propre (thème choisi par le client)
+      - Interface graphique
+    * 🌵 Weeds : 
+      - Connexion (client satisfait même si solution pas parfaite)
+      - Figma
+    * 🧗🏻 Climbing :
+      - Calendrier à revoir
+    * 🏥 Falling : 
+      - Les tests
+    * ⚡ Storm : 
+    * 🧭 Compass :
+      - Gyroscope à implémenter peu importe comment
+      - Schémas
