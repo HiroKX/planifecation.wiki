@@ -206,6 +206,7 @@
       - Figma
     * 🧗🏻 Climbing :
       - Calendrier à revoir
+      - Documentation à faire
     * 🏥 Falling : 
       - Les tests
     * ⚡ Storm : 
