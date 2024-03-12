@@ -37,4 +37,12 @@ https://github.com/wix/react-native-calendars
 
 Tant pis, on fera un thème fixe pour ce calendrier, ses features sont intéressantes, elles compenseront ce point négatif.
 
+## Problème de rendu dynamique
+
+La solution que nous avons proposé actuellement comporte des problèmes de rendus dynamiques.
+
+Nous utilisons actuellement des Tabs de react navigation pour dissocier la vue calendrier et la vue agenda du jour. Pour passer des évènements entre les composants et s'assurer qu'ils soient mis à jour, nous utilisons les signaux qui permettent d'optimiser l'affectation de données dynamique entre composants. Malheureusement, ce trio ne fonctionne pas très bien ensemble. Les données se mettent bien à jour avec les signaux mais les rendus ne sont pas automatiquement modifiés par les tabs ou le calendrier / agenda. Les tabs pré-chargent les composants pour gagner en fluidité utilisateur lorsqu'il change de pages, mais cela nous pose problème étant donné qu'ils ne sont pas re-rendus. Les signaux aussi, bien qu'ils optimisent le dynamisme de l'application, ils ne forcent pas le re-render de tout le composant comme pourrait le faire un UseState.
+
+Nous avons donc décidé de laisser tomber la partie tabs, quitte à avoir un rendu qui nous plaît moins, pour avoir un rendu plus fonctionnel
+
 
