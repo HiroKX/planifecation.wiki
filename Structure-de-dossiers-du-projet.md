@@ -4,7 +4,7 @@ Cette page vise à détailler notre choix quant à la structure de dossiers du p
 
 # Structure Serveur
 
-
+// TODO
 
 # Structure Application
 
