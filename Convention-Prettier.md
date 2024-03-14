@@ -1,1 +1,1 @@
-//TODO
+Actuellement la configuration de base
