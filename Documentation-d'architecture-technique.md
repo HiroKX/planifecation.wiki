@@ -1,1 +1,0 @@
-Documentation d'architecture technique
