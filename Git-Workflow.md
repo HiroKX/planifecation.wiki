@@ -23,7 +23,7 @@ Et encore d'autres...
 Dans notre cas, nous avons voulu l'implémenter afin de mettre à jour les patchs des packages que nous utilisons.
 Cela nous permet de renforcer la sécurité de notre application de façon automatisé.
 
-Nous avons alors essayé de l'implémenter, car oui, nous n'avons pas réussi (Voir [ici](https://github.com/HiroKX/planifecation/blob/dev/.github/workflows/update-packages.yml)). 
+Nous avons alors essayé de l'implémenter, mais cela à échoué (Voir [ici](https://github.com/HiroKX/planifecation/blob/dev/.github/workflows/update-packages.yml)). 
 La découverte de ce genre de procédure à la fin du projet ne nous a pas permis de l'implémenter rapidement...
 
 Notre workflow fonctionne de la manière suivante : 
