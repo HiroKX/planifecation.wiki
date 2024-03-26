@@ -34,8 +34,8 @@ Il est possible de lancer le back-end grâce à Docker. Ce dernier contient 2 co
 La route d'authentification permet de se connecter à l'application, elle n'a pas besoin d'être dans l'api GraphQL puisqu'elle n'affecte pas directement les données de l'application. La route permet de générer un couple de JWT, l'un permet d'être authentifié et l'autre de pouvoir rafraichir le premier jeton.
 
 ### Refresh
-La route de refresh, accessible depuis "/refresh" permet de réaliser un rafraichissement de JWT afin de pouvoir rester connecter dans l'application.
-Cette méthode n'est pas parfaite et nous en sommes conscient. Il faudrait rafraichir ce dernier à chaque rafraichissement du JWT d'authentification mais cela ne règle pas totalement le problème, les JWT générer précédemment sont encore valide et ne peuvent être invalidé. Il faut alors créer une liste permettant de bloquer les jetons de manière à ce qu'ils ne puissent plus être utilisé.
+La route de refresh, accessible depuis "/refresh" permet de réaliser un rafraichissement de JWT afin de pouvoir rester connecté dans l'application.
+Cette méthode n'est pas parfaite et nous en sommes conscients : en effet il faudrait rafraichir ce dernier à chaque rafraichissement du JWT d'authentification mais cela ne règle pas totalement le problème, les JWT générer précédemment sont encore valide et ne peuvent être invalidé. Il faut alors créer une liste permettant de bloquer les jetons de manière à ce qu'ils ne puissent plus être utilisé.
 
 ### CRUD
 Les opérations de CRUD se font à travers l'API GraphQL, accessible à travers la route "/graphql". La plupart des fonctionnalités de CRUD sont protégées grâces à des JWT qui sont gérés dans le back-end, afin de nous assurer que l'utilisateur qui souhaite effectuer une opération est bien le propriétaire des données.
