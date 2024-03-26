@@ -26,13 +26,16 @@ Chaque composant visuel venant de paper possède son template. Nous préférons 
 
 ## Conception
 
-Le back-end de l'application est structuré autour d'un seul serveur ExpressJS. Celui-ci est le point d'entrée de notre back-end qui permet de réaliser plusieurs opérations que nous pouvons résumer en 3 : Les opérations CRUD à travers une API GraphQL, l'authentification et l'inscription. Tout ce serveur est relié à une base de données PostgreSQL. 
+Le back-end de l'application est structuré autour d'un seul serveur ExpressJS. Celui-ci est le point d'entrée de notre back-end qui permet de réaliser plusieurs opérations que nous pouvons résumer en 3 : Les opérations CRUD à travers une API GraphQL, l'authentification et le refresh. Tout ce serveur est relié à une base de données PostgreSQL. 
 
 Il est possible de lancer le back-end grâce à Docker. Ce dernier contiendra 2 conteneurs : Application (Le serveur ExpressJS) et la Base de données (PostgreSQL).
 
-### Inscription
-
 ### Authentification
+La route d'authentification permet de se connecter à l'application, elle n'a pas besoin d'être dans l'api GraphQL puisqu'elle n'affecte pas directement les données de l'application. La route permet de générer un couple de JWT, l'un permet d'être authentifié et l'autre de pouvoir rafraichir le premier jeton.
+
+### Refresh
+La route de refresh, accessible depuis "/refresh" permet de réaliser un rafraichissement de JWT afin de pouvoir rester connecter dans l'application.
+Cette méthode n'est pas parfaite et nous en sommes conscient. Il faudrait rafraichir ce dernier à chaque rafraichissement du JWT d'authentification mais cela ne règle pas totalement le problème, les JWT générer précédemment sont encore valide et ne peuvent être invalidé. Il faut alors créer une liste permettant de bloquer les jetons de manière à ce qu'ils ne puissent plus être utilisé.
 
 ### CRUD
-Les opérations de CRUD se font à travers l'API GraphQL, accessible à travers la route "/graphql". Certains fonctionnalités sont protégées grâces à des jwt qui sont gérer dans le back-end. Il s'agit d'un couple de données qui permet de s'assurer que l'utilisateur qui souhaite effectuer une opération est bien le propriétaire des données.
+Les opérations de CRUD se font à travers l'API GraphQL, accessible à travers la route "/graphql". Certains fonctionnalités sont protégées grâces à des jwt qui sont gérer dans le back-end. Il y en a 2, un qui permet une utilisation régulière et un second qui permet de rafraichir le premier lorsque ce dernier est expiré. Il s'agit d'un couple de données qui permet de s'assurer que l'utilisateur qui souhaite effectuer une opération est bien le propriétaire des données.
