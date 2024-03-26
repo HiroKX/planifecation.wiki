@@ -7,7 +7,7 @@ Alpine Linux est une distribution Linux légère et orientée sécurité, conçu
 Cette caractéristique le rend particulièrement bien adapté pour les déploiements dans des conteneurs Docker. 
 C'est pourquoi son utilisation dans les CI/CD est tout particulièrement recommandé.
 
-# Pourquoi ça pose problème
+# Les Runners
 Github permet de lancer nos propres CI/CD avec ses "runners". 
 Les "runners" sont des serveurs qui exécutent les workflows. Il en existe 2 types, les hébergés par GitHub et ceux Auto-Hébergés.
 
