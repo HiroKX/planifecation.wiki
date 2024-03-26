@@ -19,5 +19,6 @@ Chaque composant visuel venant de paper possède son template. Nous préférons 
 
 # Backend
 
+## Schéma
 
 ![architecutre](https://github.com/HiroKX/planifecation/assets/57806687/ac23cc3c-f496-40a6-b8e7-ee966b6e649c)
