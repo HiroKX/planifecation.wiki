@@ -33,4 +33,4 @@ Dans ce huitième sprint, nous avons décidé du thème pour la refonte graphiqu
 
 # Sprint 9 : TESTS et mini-features et documentations
 
-Dans ce neuvième et dernier sprint, nous avons souhaité ajouter des tests à notre application, nous avions déjà des essais précédents mais des problèmes récurrents nous les ont fait repoussé. Nous avons abandonné pas mal des mini-features prévues pour nous atteler à plus de documentations qui semblait manquer
+Dans ce neuvième et dernier sprint, nous avons souhaité ajouter des tests à notre application, nous avions déjà des essais précédents mais des problèmes récurrents nous les ont fait repoussé. Nous avons abandonné pas mal des mini-features prévues pour nous atteler à plus de documentations qui semblait manquer. Nous n'étions pas certains d'arriver à implémenter les tests au vue des problèmes que nous avions rencontrés avec eux précédemment, nous avons également préféré les abandonner pour nous consacrer à la documentation
