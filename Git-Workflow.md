@@ -1,9 +1,5 @@
 Explications des différents workflow du projet : 
 
-# Versioning
-
-# Flows
-
 * [ci_check_prettier.yml](https://github.com/HiroKX/planifecation/blob/dev/.github/workflows/ci_check_prettier.yml)
   > La workflow check_prettier a pour but de vérifier que la syntaxe de code respecte un standard commun à tous pour éviter des habitudes de code qui ne seraient pas les mêmes entre les membres de groupe. Ce workflow se lance sur un ubuntu en dernière version, installe le projet ainsi que ses dépendances et lance la commande prettier check qui vérifie que tous le code respecte bien les standards d'écriture
 
