@@ -33,4 +33,6 @@ Voici la liste des OS supportés par les runners Self-Hosted :
 * openSUSE 15 ou version ultérieure
 * SUSE Enterprise Linux (SLES) 12 SP2 ou version ultérieure
 
+Comme vous pourrez le remarquer, ces systèmes d'exploitation ne sont pas aussi léger qu'Alpine.
+
 Cela permet de résoudre ce genre de problème, il est malheureusement impossible d'utiliser Alpine Linux sur ces derniers également.
