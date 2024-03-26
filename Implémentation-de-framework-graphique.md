@@ -48,3 +48,6 @@ Le thème généré par le générateur fourni par Material Design n'est pas con
 Beaucoup d'essais et de recherches pour comprendre et réussir à faire des composants paper avec les styles variants (secondary / tertiary / error) car les composants le permettant sont un peu léger
 https://blog.logrocket.com/comprehensive-guide-dark-mode-react-native/
 https://m3.material.io/styles/color/static/custom-brand
+
+  ## Finalité
+Au final, nous avons préféré mettre de côté l'implémentation d'un autre thème pour se concentrer sur un unique thème que nous avons généré.
