@@ -56,24 +56,53 @@ Expo demande une configuration et du versioning spécifique qui ne permet pas de
 | [luxon](https://github.com/moment/luxon) | Pouvoir traiter les Date en JS de manière plus simple | Successeur à moment.js qui était la référence jusque là, habitude de moment.js | Syntaxe et documentation pas très claire bien que très fonctionnel, techniquement entièrement uniquement avec les dates JS | Ne pas s'en servir et composer avec les Date de JS
 
 ## expo
-### expo sensors
-### expo secure-store
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| Expo | Un environnement de travail facile et rapide à déployer, entre iOS et Android, expo permet d'avoir une configuration qui peut être compilé sur les deux OS. De plus, il dispose d'un serveur Metro intégré qui permet d'émuler l'application directement sur son téléphone | Proposé par le professeur | Des configurations qui demandent parfois pas mal d'adaptations sur des versions d'autres packages voire des incompatibilités totales | Nous n'en connaissons pas, nous imaginons que oui mais Expo doit avoir les meilleurs compromis |
+| Expo-Sensors | Permet d'utiliser les capteurs du téléphone (gyro, notification, haptique, ...) | Nécessaires avec la configuration expo pour utiliser les capteurs du téléphone | Non si Expo utilisé |
+| Expo Secure Store | Permet d'avoir un stockage en session de différentes entitées | Nous l'utilisons pour stocker le token de session de l'utilisateur afin de ne pas lui re-demander de se reconnecter à chaque interaction | Pas intégrable avec Jest | Zustand, Redux
 
 ## prettier
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| Prettier | Standardiser l'écriture du code en équipe | Référence dans la matière | Nous avons eu quelques cas de faux positifs dans la CI vérifiant le prettier | Nous n'en connaissons pas |
 
 ## react-native-awesome-slider
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| react-native-awesome-slider | Avoir un composant slider | Nous ne voulions pas créer manuellement un slider | D'autres dépendances sont requises (reanimated et gesture-handlers) | Pas de bibliothèques récentes ou maintenues activement|
 
 ## react-native-calendars
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| react-native-calendars | Avoir un composant calendrier / Agenda | Plus simple à gérer que les créer manuellement | Des problèmes de compatibilité avec d'autres bibliothèques utilisées au même endroit | Était le meilleur compromis des autres bibliothèques, le plus maintenu à jour et avec les vues les plus intéressantes |
 
 ## react-native-gesture-handler
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| react-native-gesture-handler | Gère mieux les events de touch que nativement | Nous en avions besoin pour une autre bibliothèque | Nous avons eu un peu de mal à le rendre compatible avec la configuration Expo que nous avions | N/A |
 
 ## Paper
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| react-native-paper | Utiliser un framework graphique | Conseillé par le professeur, respecte les standards Material | Pas des composants sur tout, la gestion de styles un peu limitée dans les variantes | UI Kitten / NativeBase |
 
 ## react-native-reanimated
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| react-native-reanimated | Gère mieux les animations que React native de base | Nous en avions besoin pour plusieurs autres bibliothèques | Dépendait d'une bibliothèque difficile à intégrer à expo | N/A |
 
 ## react-native-svg
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| react-native-svg | Gérer les vecteurs pour le dessin et les events de toucher | Ce choix a été conseillé par la bibliothèque skia pour gérer les vecteurs lors du dessin notamment pour stocker les tracés | N/A | Pas recherché |
 
 ## reanimated-color-picker
+| Nom du module | Besoin | Pourquoi ce choix | Limites ? | Alternatives possibles ? |
+| --- | --- | --- | --- | --- |
+| reanimated-color-picker | Avoir une interface sympathique pour choisir une couleur | Était optimisé avec une autre bibliothèque et le meilleur compromis des color-picker que nous avons trouvé | Dépend de reanimated | [react-native-wheel-color-picker](https://github.com/Naeemur/react-native-wheel-color-picker) |
+
+# OLDS
 
 ## React-native-color-wheel
 Après consultation des différents modules proposant une roue pour choisir les couleurs. Le choix final s'est porté sur react-native-color-wheel, bien que le module n'ait pas eu de mises à jour depuis 2 ans. La seule alternative proposée qui était envisageable en terme de mise à jour récente était Reanimated Color Picker (https://github.com/alabsi91/reanimated-color-picker). Ce dernier est certes mis à jour régulièrement mais demandait des dépendances supplémentaires nécessaires au bon fonctionnement. Peut-être, afin d'améliorer la vue, qu'il serait intéressant de transiter vers Reanimated Color Picker qui propose de plus belles animations à long terme. Le but de ce module est principalement pour en extraire une variable couleur choisie par l'utilisateur, cela ne devrait donc pas présenter de trop grosses difficultés à changer si besoin.
