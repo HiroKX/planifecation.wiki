@@ -30,7 +30,9 @@ Le back-end de l'application est structuré autour d'un seul serveur ExpressJS. 
 
 Il est possible de lancer le back-end grâce à Docker. Ce dernier contiendra 2 conteneurs : Application (Le serveur ExpressJS) et la Base de données (PostgreSQL).
 
-### CRUD
-Les opérations de CRUD
-### Authentification
 ### Inscription
+
+### Authentification
+
+### CRUD
+Les opérations de CRUD se font à travers l'API GraphQL, accessible à travers la route "/graphql". Certains fonctionnalités sont protégées grâces à des jwt qui sont gérer dans le back-end. Il s'agit d'un couple de données qui permet de s'assurer que l'utilisateur qui souhaite effectuer une opération est bien le propriétaire des données.
