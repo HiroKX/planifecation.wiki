@@ -2,7 +2,8 @@
 
 ## Schéma
 
-À refaire mieux
+![Diagramme front drawio](https://github.com/HiroKX/planifecation/assets/80035757/8b9de72f-48d0-4ce8-a00c-5474fe91c83c)
+
 ![mvc](https://github.com/HiroKX/planifecation/assets/80035757/52b69fd8-de10-4b81-9079-91afdfaf2efc)
 
 
