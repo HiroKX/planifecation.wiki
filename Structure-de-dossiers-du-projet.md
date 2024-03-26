@@ -4,7 +4,17 @@ Cette page vise à détailler notre choix quant à la structure de dossiers du p
 
 # Structure Serveur
 
-// TODO
+* prisma
+ > contient les différents schémas des entités gérées ainsi que leur type en DB
+* src
+  * mutation
+    > Le dossier mutation contient pour chaque entité un fichier contenant les requêtes vers le serveur qui permettent de modifier des valeurs en base
+  * queries
+    > Le dossier queries contient pour chaque entité un fichier contenant les requêtes vers le serveur qui renvoient de la donnée à l'utilisateur
+  * tools
+    > Contient des fonctions utils pour les autres fichiers
+  * types
+    > Définition des types nécessaires pour gérer les entités voire les types complexes dont ils sont composés
 
 # Structure Application
 
