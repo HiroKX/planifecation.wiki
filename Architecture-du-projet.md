@@ -22,3 +22,15 @@ Chaque composant visuel venant de paper possède son template. Nous préférons 
 ## Schéma
 
 ![architecutre](https://github.com/HiroKX/planifecation/assets/57806687/ac23cc3c-f496-40a6-b8e7-ee966b6e649c)
+
+
+## Conception
+
+Le back-end de l'application est structuré autour d'un seul serveur ExpressJS. Celui-ci est le point d'entrée de notre back-end qui permet de réaliser plusieurs opérations que nous pouvons résumer en 3 : Les opérations CRUD à travers une API GraphQL, l'authentification et l'inscription. Tout ce serveur est relié à une base de données PostgreSQL. 
+
+Il est possible de lancer le back-end grâce à Docker. Ce dernier contiendra 2 conteneurs : Application (Le serveur ExpressJS) et la Base de données (PostgreSQL).
+
+### CRUD
+Les opérations de CRUD
+### Authentification
+### Inscription
