@@ -1,4 +1,6 @@
 # Qu'est ce qu'un OS Linux léger
+Il s'agit d'un OS qui sont spécialement conçue pour minimiser l'utilisation des ressources système. 
+Il s'agit de distribution optimisé (comprendre qui ne contiennent que l'essentiel).
 
 # Qu'est ce qu'Alpine Linux
 Alpine Linux est une distribution Linux légère et orientée sécurité, conçue principalement pour les environnements serveur et les conteneurs. Alpine offre un système très compact qui minimise l'utilisation des ressources. 
