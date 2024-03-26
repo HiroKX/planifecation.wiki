@@ -5,6 +5,7 @@
 À refaire mieux
 ![mvc](https://github.com/HiroKX/planifecation/assets/80035757/52b69fd8-de10-4b81-9079-91afdfaf2efc)
 ![architecture](https://github.com/HiroKX/planifecation/assets/57806687/74385893-4c24-41a7-9124-d8f0dc3b97b0)
+![architecutre](https://github.com/HiroKX/planifecation/assets/57806687/ac23cc3c-f496-40a6-b8e7-ee966b6e649c)
 
 ## Conception
 
