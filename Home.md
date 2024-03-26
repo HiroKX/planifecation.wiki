@@ -35,3 +35,17 @@ Afin de rajouter d'autres capteurs, nous avons également ajouté des retours ha
 ### Messages d'erreurs
 
 Des messages d'erreurs sont envoyés à l'utilisateur qui envoie des mauvaises requêtes vers le serveur. Nous avons décidé de les mettre en vert, toujours dans l'optique de tromper l'expérience de l'utilisateur.
+
+### Un booster de connexion
+
+L'utilisateur depuis son profil peut décider de "booster" sa connexion avec des valeurs qui ne semblent pas avoir de sens particulier. En vérité, il s'agit du nombre de millisecondes de chargement qu'il subira au lancement d'une sous-application pour simuler du lag. Il faut éduquer les gens à ne pas cliquer partout pour obtenir des avantages qui n'ont aucun sens !
+
+## Features abandonnées
+
+| Nom | Volonté | État | Raison |
+| --- | --- | --- | --- |
+| Alarme | Nous voulions créer un système de réveil inversé, dans le sens où une alarme était placé à toutes les minutes et l'utilisateur aurait pu désactiver les alarmes de son choix | Non commencé | Nous voulions nous concentrer sur moins de features mais mieux les soigner, cette feature était donc sous le coude si nous avions le temps de terminer les trois premières.|
+| Sélection des dates et heures via gyroscope | Nous voulions que les dates et heures soient choisissables via le gyroscope pour une expérience utilisateur précise et agréable | POC du gyro | Le développement de l'agenda nous a malheureusement pris trop de temps, il ne nous a pas permis d'insérer le gyroscope dans les temps dans ce composant, qui dépendait déjà de 3 bibliothèques différentes. En rajouter une quatrième aurait sans doute été infernale. |
+| Pop-ups intempestives | Créer des pop-up de fausses pubs qui viendraient se placer sur les vues à intervales irrégulières, avec des manières non logique pour les enlever | Non commencé | Nous voulions nous concentrer sur moins de features mais mieux les soigner, cette feature était donc sous le coude si nous avions le temps de terminer les trois premières.|
+| Gestion d'accessibilité | Embêter c'est bien, mais si on peut embêter tout le monde confortablement, c'est mieux ! Nous aurions voulu implémenter différents thèmes ainsi qu'une option pour agrandir ou rétrécir la police de l'application pour les utilisateurs qui en ressentiraient le besoin | Essais pour les thèmes dynamiques | Nous avons d'abord voulu nous focaliser sur les features principales. De plus, nous avons estimé que notre dernière refonte graphique était plus accessible, grâce à une police plus lisible pour les dyslexiques, ainsi qu'une taille plus grande et des couleurs proches mais jouant beaucoup sur leur contraste |
+| Gestion de liste d'adresses | Avoir une liste d'adresses ou de Users stockées, avec un champ aléatoire du formulaire qui irait intervertir la donnée d'un autre user que celui enregistré | Non commencé | Nous voulions nous concentrer sur moins de features mais mieux les soigner, cette feature était donc sous le coude si nous avions le temps de terminer les trois premières.|
