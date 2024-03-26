@@ -25,7 +25,8 @@ Celle-ci s'occupe également d'envoyer les informations à mon application React
 
 Elle fonctionne de cette façon : 
 
-![Diagramme sans nom drawio](https://github.com/HiroKX/planifecation/assets/57806687/3fa15442-22d6-4630-970d-40b7e0316e0d)
+![poc sequence drawio](https://github.com/HiroKX/planifecation/assets/27964078/65d705a7-2a1e-42e1-81ba-1833c6eed66d)
+
 
 Lors d'un Click sur le bouton de connexion SSO sur l'appli react, celle-ci va ouvrir une page internet qui amène vers l'API de Google afin de pouvoir se connecter à son compte Google. L'application react aura préciser le chemin de redirection vers le back-end express.
 
